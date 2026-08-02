@@ -14,8 +14,8 @@ _  / / /_  /  __  / __ | / /__  /| |_  / / /__  / _  /    __  __/
 @Desc      :   None
 """
 
-OlivaStoryCore_ver = '3.0.6'
-OlivaStoryCore_svn = 7
+OlivaStoryCore_ver = '3.0.8'
+OlivaStoryCore_svn = 9
 OlivaStoryCore_ver_short = '%s(%s)' % (str(OlivaStoryCore_ver), str(OlivaStoryCore_svn))
 
 dataDirRoot = './plugin/data/OlivaStory'
