@@ -5,7 +5,7 @@
   "summary": "OlivaStory 核心模块，实现文字游戏（文游）引擎的主要功能。",
   "description": "本模块为OlivaStory的核心模块，实现了文游引擎的主要功能。",
   "category": "trpg",
-  "tags": ["olivastory", "trpg", "official"],
+  "tags": ["olivastory", "trpg", "跑团与规则", "official"],
   "license": "AGPL-3.0-only",
   "homepage": "https://github.com/OlivOS-Team/OlivaStoryCore",
   "repository": "https://github.com/OlivOS-Team/OlivaStoryCore",
