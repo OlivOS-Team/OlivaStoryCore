@@ -1,0 +1,47 @@
+{
+  "$schema": "https://plugin.olivos.run/api/v1/feed/schemas/plugin-manifest.schema.json",
+  "schema_version": 1,
+  "namespace": "OlivaStoryCore",
+  "summary": "OlivaStory 核心模块，实现文字游戏（文游）引擎的主要功能。",
+  "description": "本模块为OlivaStory的核心模块，实现了文游引擎的主要功能。",
+  "category": "trpg",
+  "tags": ["olivastory", "trpg", "official"],
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/OlivOS-Team/OlivaStoryCore",
+  "repository": "https://github.com/OlivOS-Team/OlivaStoryCore",
+  "docs": "https://github.com/OlivOS-Team/OlivaStoryCore#readme",
+  "issues": "https://github.com/OlivOS-Team/OlivaStoryCore/issues",
+  "maintainers": [
+    {
+      "name": "OlivOS-Team",
+      "github": "OlivOS-Team",
+      "url": "https://github.com/OlivOS-Team"
+    }
+  ],
+  "compatibility": {
+    "min_olivos_svn": 190
+  },
+  "dependencies": {
+    "plugins": [
+      {
+        "namespace": "OlivaDiceCore",
+        "reason": "依赖青果核心的消息与配置处理能力"
+      }
+    ],
+    "optional_plugins": [],
+    "conflicts": [],
+    "python": [
+      {
+        "package": "pyjson5",
+        "import_name": "pyjson5",
+        "optional": true,
+        "builtin_expected": true,
+        "reason": "JSON5 文游剧本解析（可选）"
+      }
+    ]
+  },
+  "release": {
+    "asset_name": "OlivaStoryCore.opk",
+    "tag_pattern": "^v?[0-9]+\\.[0-9]+\\.[0-9]+$"
+  }
+}
